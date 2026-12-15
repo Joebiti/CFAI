@@ -1,0 +1,21 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.env
+.env.*
+# User data and generated job outputs
+workspace/
+*.log
+*.tmp
+*.zip
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+{
+  "year": 2026,
+  "cpp": {"basic_exemption":"3500", "ympe":"74600", "yampe":"85000", "base_rate":"0.0495", "first_additional_rate":"0.01", "second_additional_rate":"0.04"},
+  "ei": {"maximum_insurable_earnings":"68900", "rate":"0.0163"},
+  "sources": [
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "https://www.canada.ca/en/services/benefits/publicpensions/cpp/statement-contributions.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+    "https://www.canada.ca/en/revenue-agency/news/2023/05/the-canada-pension-plan-enhancement--businesses-individuals-and-self-employed-what-it-means-for-you.html",
+    "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html"
+  ],
+  "status":"2026 published parameters; annual full-year single-source contribution model; Schedule 8 and Schedule 13 validation pending"
+}

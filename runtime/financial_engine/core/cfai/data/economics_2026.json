@@ -1,0 +1,10 @@
+{
+  "edition": "FP Canada / Institute of Financial Planning, April 2026",
+  "source": "https://www.fpcanada.ca/docs/professionalsitelibraries/standards/projection-assumption-guidelines.pdf",
+  "return_basis": "nominal_geometric_before_fees",
+  "inflation": "0.021",
+  "wage_growth": "0.031",
+  "borrowing_reference": "0.044",
+  "returns": {"short_term": "0.024", "fixed_income": "0.032", "canadian_equity": "0.063", "us_equity": "0.064", "international_equity": "0.066", "emerging_equity": "0.075"},
+  "equity_dividend_fraction": "0.33"
+}

@@ -1,0 +1,3 @@
+# Preserve exact bytes for hash-checked case files, calibration and source fingerprints.
+# Disable automatic newline conversion across Windows/Linux checkouts.
+* -text

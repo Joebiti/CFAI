@@ -1,0 +1,71 @@
+{
+  "year": 2026,
+  "federal": {
+    "bpa_max": "16452",
+    "bpa_min": "14829",
+    "phase_start": "181440",
+    "phase_end": "258482",
+    "employment_max": "1501",
+    "credit_rate": "0.14"
+  },
+  "ontario": {
+    "bpa": "12989",
+    "credit_rate": "0.0505",
+    "surtax_thresholds": [
+      "5818",
+      "7446"
+    ],
+    "surtax_rates": [
+      "0.20",
+      "0.36"
+    ],
+    "reduction_basic": "300",
+    "reduction_dependent": "554",
+    "health_premium": [
+      [
+        "20000",
+        "0",
+        "0.06",
+        "300"
+      ],
+      [
+        "36000",
+        "300",
+        "0.06",
+        "450"
+      ],
+      [
+        "48000",
+        "450",
+        "0.25",
+        "600"
+      ],
+      [
+        "72000",
+        "600",
+        "0.25",
+        "750"
+      ],
+      [
+        "200000",
+        "750",
+        "0.25",
+        "900"
+      ]
+    ],
+    "lift": {
+      "maximum": "875",
+      "employment_rate": "0.0505",
+      "individual_threshold": "32500",
+      "family_threshold": "65000",
+      "phase_rate": "0.05"
+    }
+  },
+  "sources": [
+    "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jan-122nd-edition-effective-january-1-2026/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "https://budget.ontario.ca/2026/fallstatement/provisions.html"
+  ],
+  "status": "payroll-source parameters; annual return validation pending"
+}

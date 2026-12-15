@@ -1,0 +1,7 @@
+{
+  "row_count": 30736,
+  "source_archive_sha256": "4a1f6fba8533f31e8269737b6656a418a01a6ed49530a628c611e4004c74b2d9",
+  "csv_sha256": "0c7ce56d221e1d02848cbf836560828f68450a91162eb955158a3f553e3ca742",
+  "source": "https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates",
+  "scope": "Published table values; no automatic eligibility/private income determination."
+}

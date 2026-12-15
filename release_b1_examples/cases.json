@@ -1,0 +1,182 @@
+[
+  {
+    "case": "C2-01",
+    "source_case": "C02",
+    "role": "Young professional",
+    "retirement_age": 65,
+    "files": {
+      "request": {
+        "path": "C2-01_request.json",
+        "sha256": "561fa753433f9839e40a3aba32f221929505efcef67681b3a35728ee01d93a7a"
+      },
+      "allocation": {
+        "path": "C2-01_allocation.json",
+        "sha256": "f0f46fad4377a5c11a75e4d16bbf9f79a5571c071898b8d804763b702733af4e"
+      },
+      "baseline": {
+        "path": "C2-01_baseline.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "pilot": {
+        "path": "C2-01_pilot.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "assumptions": {
+        "path": "C2-01_assumptions.json",
+        "sha256": "200cb4b71aec1baea412635ec5c577f61e3a99c0e8775c34eefe0b7cdf78973f"
+      }
+    },
+    "opening_balance_sheet_fixed": true,
+    "case_status": "fictional research contract, final comparison pending Release C/D"
+  },
+  {
+    "case": "C2-02",
+    "source_case": "C03",
+    "role": "Established homeowner",
+    "retirement_age": 65,
+    "files": {
+      "request": {
+        "path": "C2-02_request.json",
+        "sha256": "b689a256309fa07d9392198c7213dee3f7af228f9e7b7a1bc966b5e1509371bd"
+      },
+      "allocation": {
+        "path": "C2-02_allocation.json",
+        "sha256": "31d17b3a1fa3e5e2fc2ab11e73db8bad00a2eb52a964e7b81fccdc5a0578cf48"
+      },
+      "baseline": {
+        "path": "C2-02_baseline.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "pilot": {
+        "path": "C2-02_pilot.json",
+        "sha256": "77538bad591904a2171b5b23c82e0e1942ae1e104e74802a6ee3740c30da9191"
+      },
+      "assumptions": {
+        "path": "C2-02_assumptions.json",
+        "sha256": "200cb4b71aec1baea412635ec5c577f61e3a99c0e8775c34eefe0b7cdf78973f"
+      }
+    },
+    "opening_balance_sheet_fixed": true,
+    "case_status": "fictional research contract, final comparison pending Release C/D"
+  },
+  {
+    "case": "C2-03",
+    "source_case": "C04",
+    "role": "Business owner",
+    "retirement_age": 60,
+    "files": {
+      "request": {
+        "path": "C2-03_request.json",
+        "sha256": "7c652a12d1829469606d4f4439a963c31568dec3c5c9898983aca51d3ddbb107"
+      },
+      "allocation": {
+        "path": "C2-03_allocation.json",
+        "sha256": "1cf661c3e2cdb01fe1db54fc00537a0d9af1c63458a4258d778a27533e89102e"
+      },
+      "baseline": {
+        "path": "C2-03_baseline.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "pilot": {
+        "path": "C2-03_pilot.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "assumptions": {
+        "path": "C2-03_assumptions.json",
+        "sha256": "c8967b94ec1695c851c67db04631e5c81a4a939361cfd4784982b172d22f9039"
+      }
+    },
+    "opening_balance_sheet_fixed": true,
+    "case_status": "fictional research contract, final comparison pending Release C/D"
+  },
+  {
+    "case": "C2-04",
+    "source_case": "C05",
+    "role": "Financially distressed worker",
+    "retirement_age": 65,
+    "files": {
+      "request": {
+        "path": "C2-04_request.json",
+        "sha256": "5f0c4114470b99175372392ee0092a3a63497e55e5c41f4231faf687da3343b2"
+      },
+      "allocation": {
+        "path": "C2-04_allocation.json",
+        "sha256": "f0f46fad4377a5c11a75e4d16bbf9f79a5571c071898b8d804763b702733af4e"
+      },
+      "baseline": {
+        "path": "C2-04_baseline.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "pilot": {
+        "path": "C2-04_pilot.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "assumptions": {
+        "path": "C2-04_assumptions.json",
+        "sha256": "200cb4b71aec1baea412635ec5c577f61e3a99c0e8775c34eefe0b7cdf78973f"
+      }
+    },
+    "opening_balance_sheet_fixed": true,
+    "case_status": "fictional research contract, final comparison pending Release C/D"
+  },
+  {
+    "case": "C2-05",
+    "source_case": "C06",
+    "role": "High-net-worth professional",
+    "retirement_age": 62,
+    "files": {
+      "request": {
+        "path": "C2-05_request.json",
+        "sha256": "d294e16b5f3fc6eb65ff12dbc63d79e43173882acbdfe9512cb40f4f9b142abb"
+      },
+      "allocation": {
+        "path": "C2-05_allocation.json",
+        "sha256": "0c36bed00e3d9669e069e7d90ba7358e04d3c0c55f99109dfd1352d37e46b487"
+      },
+      "baseline": {
+        "path": "C2-05_baseline.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "pilot": {
+        "path": "C2-05_pilot.json",
+        "sha256": "377a40caa00d56e4a564c4c6795e9477dfa4948674dc9e7437badf877ed0e855"
+      },
+      "assumptions": {
+        "path": "C2-05_assumptions.json",
+        "sha256": "200cb4b71aec1baea412635ec5c577f61e3a99c0e8775c34eefe0b7cdf78973f"
+      }
+    },
+    "opening_balance_sheet_fixed": true,
+    "case_status": "fictional research contract, final comparison pending Release C/D"
+  },
+  {
+    "case": "C2-06",
+    "source_case": "C03 long-horizon engineering variation",
+    "role": "Prospective property investor",
+    "retirement_age": 65,
+    "files": {
+      "request": {
+        "path": "C2-06_request.json",
+        "sha256": "974f70f0316b217fb8d3d0d1cdae7657e22257fe05f075a25ed07e799fc1107c"
+      },
+      "allocation": {
+        "path": "C2-06_allocation.json",
+        "sha256": "7137deb92bfbbf5bd550f84ffc52f770bcd53e8aa4293d4565b934ffa829e33f"
+      },
+      "baseline": {
+        "path": "C2-06_baseline.json",
+        "sha256": "b0f3b2710bf7515b27265291e6e6181fbc99b24ee74cb5dd9713f901a7fd6960"
+      },
+      "pilot": {
+        "path": "C2-06_pilot.json",
+        "sha256": "680c64d22c9bb000d8906a1ad2e95d11da9946b1cc594b5744a8460c31070788"
+      },
+      "assumptions": {
+        "path": "C2-06_assumptions.json",
+        "sha256": "200cb4b71aec1baea412635ec5c577f61e3a99c0e8775c34eefe0b7cdf78973f"
+      }
+    },
+    "opening_balance_sheet_fixed": true,
+    "case_status": "fictional research contract, final comparison pending Release C/D"
+  }
+]

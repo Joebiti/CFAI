@@ -1,0 +1,38 @@
+{
+  "year": 2027,
+  "as_of": "2026-12-02",
+  "status": "published payroll inputs, announced OAS adjustment; annual return validation pending",
+  "source": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+  "overrides": {
+    "tax": {
+      "federal.thresholds.1": "60044",
+      "federal.thresholds.2": "120088",
+      "federal.thresholds.3": "186157",
+      "federal.thresholds.4": "265203",
+      "ontario.thresholds.1": "55023",
+      "ontario.thresholds.2": "110049"
+    },
+    "credits": {
+      "federal.bpa_max": "16879",
+      "federal.bpa_min": "15214",
+      "federal.phase_start": "186157",
+      "federal.phase_end": "265203",
+      "federal.employment_max": "1540",
+      "ontario.bpa": "13261",
+      "ontario.surtax_thresholds.0": "5940",
+      "ontario.surtax_thresholds.1": "7603",
+      "ontario.reduction_basic": "306"
+    },
+    "payroll": {
+      "cpp.ympe": "76700",
+      "cpp.yampe": "87400",
+      "cpp.base_rate": ".0475",
+      "ei.maximum_insurable_earnings": "70800",
+      "ei.rate": ".0164"
+    }
+  },
+  "federal_indexation": "0.026",
+  "ontario_indexation": "0.021",
+  "oas_q1_increase": "0.004",
+  "oas_source": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html"
+}

@@ -1,0 +1,162 @@
+{
+  "row_count": 15368,
+  "csv_sha256": "dd6bd78fab7f6339b455046138d38dc41004d66582f1a6adcb165237a3d2b135",
+  "sources": [
+    {
+      "pdf": "SG3-3-2026-1.pdf",
+      "sha256": "3633d66fe66f67d82acebe970c3d32d8203bb973c2792fe6e238a71c1efa1be5",
+      "pages": 104,
+      "quarter": 1,
+      "income_year": 2024,
+      "oas_65": "742.31",
+      "oas_75": "816.54",
+      "tables": {
+        "single": {
+          "rows": 1109,
+          "maximum": "1108.74",
+          "cutoff": "22488.00",
+          "first_page": 3,
+          "last_page": 23
+        },
+        "partner_oas": {
+          "rows": 668,
+          "maximum": "667.41",
+          "cutoff": "29712.00",
+          "first_page": 25,
+          "last_page": 38
+        },
+        "partner_no_oas_or_allowance": {
+          "rows": 1109,
+          "maximum": "1108.74",
+          "cutoff": "53904.00",
+          "first_page": 39,
+          "last_page": 60
+        },
+        "partner_allowance": {
+          "rows": 916,
+          "maximum": "667.41",
+          "cutoff": "41616.00",
+          "first_page": 61,
+          "last_page": 79
+        }
+      }
+    },
+    {
+      "pdf": "SG3-3-2026-2.pdf",
+      "sha256": "05dcda7b2a0ad717a312504892912da286985369e531c8a3a93b05442c577b3d",
+      "pages": 105,
+      "quarter": 2,
+      "income_year": 2024,
+      "oas_65": "743.05",
+      "oas_75": "817.36",
+      "tables": {
+        "single": {
+          "rows": 1110,
+          "maximum": "1109.85",
+          "cutoff": "22512.00",
+          "first_page": 3,
+          "last_page": 24
+        },
+        "partner_oas": {
+          "rows": 669,
+          "maximum": "668.08",
+          "cutoff": "29760.00",
+          "first_page": 25,
+          "last_page": 38
+        },
+        "partner_no_oas_or_allowance": {
+          "rows": 1110,
+          "maximum": "1109.85",
+          "cutoff": "53952.00",
+          "first_page": 39,
+          "last_page": 60
+        },
+        "partner_allowance": {
+          "rows": 917,
+          "maximum": "668.08",
+          "cutoff": "41664.00",
+          "first_page": 61,
+          "last_page": 79
+        }
+      }
+    },
+    {
+      "pdf": "SG3-3-2026-3.pdf",
+      "sha256": "94ebd9012adf79df9d51f97d1e6db5408075a2326d49413f073759b48c2a0df2",
+      "pages": 105,
+      "quarter": 3,
+      "income_year": 2025,
+      "oas_65": "751.97",
+      "oas_75": "827.17",
+      "tables": {
+        "single": {
+          "rows": 1124,
+          "maximum": "1123.17",
+          "cutoff": "22800.00",
+          "first_page": 3,
+          "last_page": 24
+        },
+        "partner_oas": {
+          "rows": 677,
+          "maximum": "676.09",
+          "cutoff": "30096.00",
+          "first_page": 25,
+          "last_page": 38
+        },
+        "partner_no_oas_or_allowance": {
+          "rows": 1124,
+          "maximum": "1123.17",
+          "cutoff": "54624.00",
+          "first_page": 39,
+          "last_page": 60
+        },
+        "partner_allowance": {
+          "rows": 928,
+          "maximum": "676.09",
+          "cutoff": "42144.00",
+          "first_page": 61,
+          "last_page": 79
+        }
+      }
+    },
+    {
+      "pdf": "SG3-3-2026-4.pdf",
+      "sha256": "d66a5843f071ff1ab314679ec52db3cc3d66a07fbc7c268f4b9f33b343caddce",
+      "pages": 107,
+      "quarter": 4,
+      "income_year": 2025,
+      "oas_65": "762.50",
+      "oas_75": "838.75",
+      "tables": {
+        "single": {
+          "rows": 1140,
+          "maximum": "1138.90",
+          "cutoff": "23112.00",
+          "first_page": 3,
+          "last_page": 25
+        },
+        "partner_oas": {
+          "rows": 686,
+          "maximum": "685.56",
+          "cutoff": "30528.00",
+          "first_page": 26,
+          "last_page": 40
+        },
+        "partner_no_oas_or_allowance": {
+          "rows": 1140,
+          "maximum": "1138.90",
+          "cutoff": "55392.00",
+          "first_page": 41,
+          "last_page": 63
+        },
+        "partner_allowance": {
+          "rows": 941,
+          "maximum": "685.56",
+          "cutoff": "42768.00",
+          "first_page": 64,
+          "last_page": 83
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "minimum_working_income": "3000",
+  "phase_in_rate": "0.27",
+  "phase_out_rate": "0.15",
+  "single_max": "1665",
+  "single_phaseout": "27392",
+  "family_max": "2869",
+  "family_phaseout": "31251",
+  "source": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+  "status": "published amounts, ordinary calculation reconstructed; final Schedule 6 pending"
+}

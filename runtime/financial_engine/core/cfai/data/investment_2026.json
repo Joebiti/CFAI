@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "capital_gain_inclusion": "0.5",
+  "eligible_gross_up": "1.38",
+  "noneligible_gross_up": "1.15",
+  "federal_eligible_credit": "0.150198",
+  "federal_noneligible_credit": "0.090301",
+  "ontario_eligible_credit": "0.10",
+  "ontario_noneligible_credit": "0.029863",
+  "sources": ["https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html", "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html", "https://www.ontario.ca/page/ontario-dividend-tax-credit"],
+  "verified_as_of": "2026-12-01"
+}

@@ -1,0 +1,5 @@
+# Versions from the original accepted Windows environment (Python 3.15.2).
+pydantic==2.14.4
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1

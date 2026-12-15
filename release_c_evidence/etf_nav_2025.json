@@ -1,0 +1,32 @@
+{
+  "INV09": {
+    "nav": "39.657379",
+    "date": "2025-12-31",
+    "file": "Source/iShares-Canadian-Select-Dividend-Index-ETF_fund.xls",
+    "sha256": "0fa0486ce6ec3f4edf9e27804207c866f8b2940e298285440ba33ad8b7f3ec0c"
+  },
+  "INV04": {
+    "nav": "20.190606",
+    "date": "2025-12-31",
+    "file": "Source/iShares-Core-Canadian-Corporate-Bond-Index-ETF_fund.xls",
+    "sha256": "b86ab63344de487f3070d570370cbdbccfb8a7b9ef988d4478da14b02c4dc753"
+  },
+  "INV03": {
+    "nav": "19.229304",
+    "date": "2025-12-31",
+    "file": "Source/iShares-Core-Canadian-Government-Bond-Index-ETF_fund.xls",
+    "sha256": "4e89a9280e91b7b32ca6d9764cecb21278838ab0c80ba8bf569af87dd97ad470"
+  },
+  "INV10": {
+    "nav": "62.245182",
+    "date": "2025-12-31",
+    "file": "Source/iShares-NASDAQ-100-Index-ETF-CAD-Hedged_fund.xls",
+    "sha256": "93a6ef1840200fabb576d33266fdabe6467eef28ffb6128359b4545ec60c2d30"
+  },
+  "INV11": {
+    "nav": "15.433733",
+    "date": "2025-12-31",
+    "file": "Source/iShares-SPTSX-Capped-REIT-Index-ETF_fund.xls",
+    "sha256": "c88a396196dd5235f3bc6efbed0dd269416c8ef38acc6e900e9845db3440b9c1"
+  }
+}

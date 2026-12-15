@@ -1,0 +1,65 @@
+{
+  "source": "distribution-characteristics-2025-q4-en-ca.pdf, Total rows, per unit CAD, 2025; foreign tax shown as signed deduction; no extrapolation",
+  "rows": {
+    "XGB": {
+      "cash": "0.59800",
+      "reinvested": "0.00000",
+      "total": "0.59800",
+      "eligible_dividends": "0.00000",
+      "noneligible_dividends": "0.00000",
+      "other_income": "0.58472",
+      "capital_gains": "0.00000",
+      "return_of_capital": "0.01328",
+      "foreign_income": "0.00000",
+      "foreign_tax_paid_signed": "0.00000"
+    },
+    "XCB": {
+      "cash": "0.83000",
+      "reinvested": "0.00000",
+      "total": "0.83000",
+      "eligible_dividends": "0.00000",
+      "noneligible_dividends": "0.00000",
+      "other_income": "0.79971",
+      "capital_gains": "0.00000",
+      "return_of_capital": "0.03029",
+      "foreign_income": "0.00000",
+      "foreign_tax_paid_signed": "0.00000"
+    },
+    "XDV": {
+      "cash": "1.37100",
+      "reinvested": "1.36895",
+      "total": "2.73995",
+      "eligible_dividends": "1.33926",
+      "noneligible_dividends": "0.00000",
+      "other_income": "0.00000",
+      "capital_gains": "1.40069",
+      "return_of_capital": "0.00000",
+      "foreign_income": "0.00000",
+      "foreign_tax_paid_signed": "0.00000"
+    },
+    "XQQ": {
+      "cash": "0.15647",
+      "reinvested": "1.35318",
+      "total": "1.50965",
+      "eligible_dividends": "0.00176",
+      "noneligible_dividends": "0.00000",
+      "other_income": "0.00000",
+      "capital_gains": "1.35318",
+      "return_of_capital": "0.00028",
+      "foreign_income": "0.18168",
+      "foreign_tax_paid_signed": "-0.02725"
+    },
+    "XRE": {
+      "cash": "0.77100",
+      "reinvested": "0.00000",
+      "total": "0.77100",
+      "eligible_dividends": "0.00000",
+      "noneligible_dividends": "0.00000",
+      "other_income": "0.37563",
+      "capital_gains": "0.02913",
+      "return_of_capital": "0.24810",
+      "foreign_income": "0.11814",
+      "foreign_tax_paid_signed": "0.00000"
+    }
+  }
+}

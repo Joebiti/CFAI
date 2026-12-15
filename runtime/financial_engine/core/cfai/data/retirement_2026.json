@@ -1,0 +1,130 @@
+{
+  "year": 2026,
+  "cpp_january_max_at_65": "1507.65",
+  "cpp_early_monthly": "0.006",
+  "cpp_late_monthly": "0.007",
+  "oas_late_monthly": "0.006",
+  "oas_recovery_threshold": "95323",
+  "oas_recovery_rate": "0.15",
+  "oas_65": [
+    "742.31",
+    "743.05",
+    "751.97",
+    "762.50"
+  ],
+  "oas_75": [
+    "816.54",
+    "817.36",
+    "827.17",
+    "838.75"
+  ],
+  "gis": {
+    "single": [
+      [
+        "1108.74",
+        "22488",
+        "10256"
+      ],
+      [
+        "1109.85",
+        "22512",
+        "10256"
+      ],
+      [
+        "1123.17",
+        "22800",
+        "10352"
+      ],
+      [
+        "1138.90",
+        "23112",
+        "10496"
+      ]
+    ],
+    "partner_oas": [
+      [
+        "667.41",
+        "29712",
+        "8704"
+      ],
+      [
+        "668.08",
+        "29760",
+        "8704"
+      ],
+      [
+        "676.09",
+        "30096",
+        "8800"
+      ],
+      [
+        "685.56",
+        "30528",
+        "8800"
+      ]
+    ],
+    "partner_no_oas_or_allowance": [
+      [
+        "1108.74",
+        "53904",
+        "20512"
+      ],
+      [
+        "1109.85",
+        "53952",
+        "20512"
+      ],
+      [
+        "1123.17",
+        "54624",
+        "20704"
+      ],
+      [
+        "1138.90",
+        "55392",
+        "20992"
+      ]
+    ],
+    "partner_allowance": [
+      [
+        "667.41",
+        "41616",
+        "8704"
+      ],
+      [
+        "668.08",
+        "41664",
+        "8704"
+      ],
+      [
+        "676.09",
+        "42144",
+        "8800"
+      ],
+      [
+        "685.56",
+        "42768",
+        "8800"
+      ]
+    ]
+  },
+  "federal_age_max": "9208",
+  "federal_age_threshold": "46432",
+  "ontario_age_max": "6342",
+  "ontario_age_threshold": "47210",
+  "age_phase_rate": "0.15",
+  "federal_pension_max": "2000",
+  "ontario_pension_max": "1796",
+  "sources": [
+    "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+    "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+    "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-january-march.html",
+    "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-april-june.html",
+    "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-july-september.html",
+    "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-october-december.html",
+    "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1/td1-26e.pdf",
+    "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1on/td1on-26e.pdf",
+    "https://laws-lois.justice.gc.ca/eng/acts/O-9/section-7.1.html"
+  ]
+}
